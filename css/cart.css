@@ -1,0 +1,43 @@
+
+
+#product-pic {
+ border-right: solid 1px silver;    
+
+}
+
+#pic {
+    width: 47vw;
+    height: 100vh;
+}
+
+#small-pics {
+    background-color: gold;
+}
+
+#sub-pic {
+    width: 17vw;
+    height: 22vh;
+    margin-left: 40px;
+    border:solid 1px silver ;
+}
+
+#sub-box{
+    border-bottom: dotted 1px silver;
+    height:25vh
+}
+#second-box{
+    border-bottom: dotted 1px silver;
+    height:25vh;
+}
+#product-details{
+    border-bottom: dotted 1px silver;
+    height:25vh;
+    
+}
+#icon-spacing{
+    margin-left: 20px;
+}
+#wishlist{
+    border-bottom: dotted 1px silver;
+    
+}

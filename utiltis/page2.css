@@ -1,0 +1,43 @@
+#container {
+    background-color: rgb(233, 231, 231)
+}
+
+#navcolor {
+    background-image: linear-gradient(to right, rgb(58, 153, 241), blue);
+    text-align: center;
+    border-color: rgb(43, 43, 252);
+    color: white;
+}
+
+#nav-text-color {
+    color: white;
+}
+
+#logo {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+#search-button-style {
+    color: white;
+    border-radius: 10px;
+}
+
+#container {
+
+    display: flex;
+
+}
+
+#box1 {
+
+    display: flex;
+    flex-direction: column;
+}
+
+#box2 {
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}

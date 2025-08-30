@@ -1,0 +1,46 @@
+
+section{
+    padding-top: 40px;
+
+}
+.section-b-space {
+    padding-bottom: 40px;
+}
+.breadcrumb-section{
+    background-color: #f8f8f8;
+    position: relative;
+
+}
+.page-title{
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    height: 100%;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+.breadcrumb{
+    background-color: transparent;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #555555;
+    font-weight: 600;
+    margin: 0;
+    padding: 5px;
+}
+.breadcrumb-link{
+    display: inline-block;
+    
+}
+.breadcrumb-item{
+    text-decoration: none;
+    font-size: 17px;
+    margin-right: 1vw;
+}

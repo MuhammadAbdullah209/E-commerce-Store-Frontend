@@ -1,0 +1,163 @@
+html,
+body {
+    padding: 0;
+    margin: 0;
+}
+/* 
+#container {
+    background-color: rgb(233, 231, 231)
+} */
+
+#col {
+    background-color: yellowgreen;
+}
+
+.nav-int {
+
+    padding: 20px;
+    height: 5px;
+    margin-top: -20px;
+    width: 94.5vw;
+    background-image: linear-gradient(to right, rgb(255, 0, 85), red);
+    border-top: solid 2px rgba(247, 4, 57, 0.74);
+    box-shadow: 1px 1px 1px 1px rgba(250, 5, 66, 0.37);
+    color: white;
+    border-radius: 20px;
+
+}
+
+.nav {
+    margin-top: 0px;
+    width: 150vw;
+    height: 7vh;
+
+
+}
+
+.btn-function{
+    display: inline;
+    position: relative;
+    left: 204vh;
+    top: 54vh;
+}
+.btn-funtion_1{
+    display: inline;
+    position: relative;
+    top: 50vh;
+}
+#products {
+    background-color: aqua;
+
+    display: flex;
+    /* padding: 20px; */
+}
+
+#product-col {
+    background-color: green;
+    height: 15vw;
+
+
+
+}
+
+#last-chance {
+    background-color: skyblue;
+    height: 62vh;
+    padding: 20px;
+}
+
+#inner-last {
+    background-color: yellow;
+    padding: 8px;
+    height: 8vh
+}
+
+#s1 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#s2 {
+    
+    margin-bottom: 15px;
+    
+}
+
+#logo {
+   margin-bottom: 10px;
+
+}
+
+#navcolor {
+    background-image:linear-gradient(to right , rgb(58, 153, 241) , blue); text-align: center;
+    border-color:rgb(43, 43, 252);
+}
+
+#nav-text-color {
+    color: white;
+}
+
+#search-button-style {
+    color: white;
+    border-radius: 10px;
+}
+
+#row-product {
+    height: fit-content;
+    background-color: gold;
+    margin-left: 327px;
+    margin-top: -315px;
+    display: flex;
+}
+
+.built {
+    width: 100%;
+    height: auto;
+}
+
+.product-desc {
+   
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.align-product {
+    width: 50vw;
+    border: 1px #eeeeee;
+    height: 69.7vh;
+}
+
+.sub-items {
+    border: 1px purple solid;
+    height: 10vh;
+}
+
+.item-block {
+    display: flex;
+}
+
+.item-1 {
+    border: 1px solid #eeeeee;
+    width: 24.2vw;
+    height: 30vh;
+}
+.sizing-1 {
+    border: 1px solid #eeeeee;
+    width: 100%;
+    height: 8rem;
+    display: flex;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.sizing-2{
+    border: 1px solid #eeeeee;
+    width: 100%;
+    height: 10rem;
+    display: flex;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.img-sze {
+    height: 100%;
+    width: 100%;
+  }
